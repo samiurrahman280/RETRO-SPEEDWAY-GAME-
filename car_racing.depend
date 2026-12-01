@@ -1,0 +1,691 @@
+# depslib dependency file v1.0
+1713974471 source:d:\computer_graphics_project\car_racing\main.cpp
+	<windows.h>
+	<GL/glut.h>
+	"road.h"
+	"tree.h"
+	"lake.h"
+	"building.h"
+	"lampost.h"
+	"car.h"
+	"animation.h"
+	"merging.h"
+	"text.h"
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\windows.h
+	<winresrc.h>
+	<stdarg.h>
+	<windef.h>
+	<wincon.h>
+	<winbase.h>
+	<wingdi.h>
+	<winuser.h>
+	<winnls.h>
+	<winver.h>
+	<winnetwk.h>
+	<winreg.h>
+	<winsvc.h>
+	<cderr.h>
+	<dde.h>
+	<ddeml.h>
+	<dlgs.h>
+	<imm.h>
+	<lzexpand.h>
+	<mmsystem.h>
+	<nb30.h>
+	<rpc.h>
+	<shellapi.h>
+	<winperf.h>
+	<commdlg.h>
+	<winspool.h>
+	<winsock2.h>
+	<winsock.h>
+	<ole2.h>
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\winresrc.h
+	<winuser.h>
+	<winnt.h>
+	<winver.h>
+	<dde.h>
+	<dlgs.h>
+	<commctrl.h>
+
+1301111164 c:\program files (x86)\codeblocks\mingw\include\winuser.h
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\winnt.h
+	<winerror.h>
+	<string.h>
+	<basetsd.h>
+	<pshpack4.h>
+	<poppack.h>
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\winerror.h
+
+1341006776 c:\program files (x86)\codeblocks\mingw\include\string.h
+	<_mingw.h>
+	<stddef.h>
+
+1341006770 c:\program files (x86)\codeblocks\mingw\include\_mingw.h
+
+1301111148 c:\program files (x86)\codeblocks\mingw\include\basetsd.h
+
+1301111156 c:\program files (x86)\codeblocks\mingw\include\pshpack4.h
+
+1301111156 c:\program files (x86)\codeblocks\mingw\include\poppack.h
+
+1301111164 c:\program files (x86)\codeblocks\mingw\include\winver.h
+
+1301111148 c:\program files (x86)\codeblocks\mingw\include\dde.h
+
+1301111150 c:\program files (x86)\codeblocks\mingw\include\dlgs.h
+
+1301111148 c:\program files (x86)\codeblocks\mingw\include\commctrl.h
+	<prsht.h>
+
+1301111156 c:\program files (x86)\codeblocks\mingw\include\prsht.h
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\windef.h
+	<winnt.h>
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\wincon.h
+
+1301111160 c:\program files (x86)\codeblocks\mingw\include\winbase.h
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\wingdi.h
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\winnls.h
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\winnetwk.h
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\winreg.h
+
+1301111164 c:\program files (x86)\codeblocks\mingw\include\winsvc.h
+
+1301111148 c:\program files (x86)\codeblocks\mingw\include\cderr.h
+
+1301111148 c:\program files (x86)\codeblocks\mingw\include\ddeml.h
+
+1301111150 c:\program files (x86)\codeblocks\mingw\include\imm.h
+
+1301111154 c:\program files (x86)\codeblocks\mingw\include\lzexpand.h
+
+1301111154 c:\program files (x86)\codeblocks\mingw\include\mmsystem.h
+
+1301111154 c:\program files (x86)\codeblocks\mingw\include\nb30.h
+
+1301111158 c:\program files (x86)\codeblocks\mingw\include\rpc.h
+	<windows.h>
+	<rpcdce.h>
+	<rpcnsi.h>
+	<rpcnterr.h>
+	<winerror.h>
+	<excpt.h>
+
+1301111158 c:\program files (x86)\codeblocks\mingw\include\rpcdce.h
+	<basetyps.h>
+	<rpcdcep.h>
+
+1301111148 c:\program files (x86)\codeblocks\mingw\include\basetyps.h
+
+1301111158 c:\program files (x86)\codeblocks\mingw\include\rpcdcep.h
+
+1301111158 c:\program files (x86)\codeblocks\mingw\include\rpcnsi.h
+
+1301111158 c:\program files (x86)\codeblocks\mingw\include\rpcnterr.h
+
+1341006772 c:\program files (x86)\codeblocks\mingw\include\excpt.h
+	<_mingw.h>
+	<windef.h>
+
+1301111160 c:\program files (x86)\codeblocks\mingw\include\shellapi.h
+	<pshpack2.h>
+	<poppack.h>
+
+1301111156 c:\program files (x86)\codeblocks\mingw\include\pshpack2.h
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\winperf.h
+
+1301111148 c:\program files (x86)\codeblocks\mingw\include\commdlg.h
+	<unknwn.h>
+	<prsht.h>
+
+1301111160 c:\program files (x86)\codeblocks\mingw\include\unknwn.h
+	<windows.h>
+	<objfwd.h>
+	<wtypes.h>
+
+1301111156 c:\program files (x86)\codeblocks\mingw\include\objfwd.h
+	<basetyps.h>
+
+1301111164 c:\program files (x86)\codeblocks\mingw\include\wtypes.h
+	<rpc.h>
+	<rpcndr.h>
+
+1301111158 c:\program files (x86)\codeblocks\mingw\include\rpcndr.h
+	<rpcnsip.h>
+	<objfwd.h>
+
+1301111158 c:\program files (x86)\codeblocks\mingw\include\rpcnsip.h
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\winspool.h
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\winsock2.h
+	<windows.h>
+
+1301111162 c:\program files (x86)\codeblocks\mingw\include\winsock.h
+	<windows.h>
+	<mswsock.h>
+
+1301111154 c:\program files (x86)\codeblocks\mingw\include\mswsock.h
+
+1301111156 c:\program files (x86)\codeblocks\mingw\include\ole2.h
+	<winerror.h>
+	<objbase.h>
+	<olectlid.h>
+	<oleauto.h>
+	<oleidl.h>
+
+1301111154 c:\program files (x86)\codeblocks\mingw\include\objbase.h
+	<rpc.h>
+	<rpcndr.h>
+	<stdlib.h>
+	<basetyps.h>
+	<wtypes.h>
+	<unknwn.h>
+	<objidl.h>
+	<cguid.h>
+
+1341006776 c:\program files (x86)\codeblocks\mingw\include\stdlib.h
+	<_mingw.h>
+	<stddef.h>
+
+1301111156 c:\program files (x86)\codeblocks\mingw\include\objidl.h
+	<objfwd.h>
+
+1301111148 c:\program files (x86)\codeblocks\mingw\include\cguid.h
+
+1301111156 c:\program files (x86)\codeblocks\mingw\include\olectlid.h
+
+1301111156 c:\program files (x86)\codeblocks\mingw\include\oleauto.h
+	<oaidl.h>
+
+1301111154 c:\program files (x86)\codeblocks\mingw\include\oaidl.h
+	<windows.h>
+	<ole2.h>
+
+1301111156 c:\program files (x86)\codeblocks\mingw\include\oleidl.h
+	<objfwd.h>
+
+1753509834 c:\program files (x86)\codeblocks\mingw\include\gl\glut.h
+	<windows.h>
+	<GL/gl.h>
+	<GL/glu.h>
+
+1632060797 c:\program files (x86)\codeblocks\mingw\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1301111164 c:\program files (x86)\codeblocks\mingw\include\gl\gl.h
+
+1301111164 c:\program files (x86)\codeblocks\mingw\include\gl\glu.h
+	<stddef.h>
+	<GL/gl.h>
+
+1713974471 d:\computer_graphics_project\car_racing\road.h
+	<windows.h>
+	<GL/glut.h>
+
+1713698659 d:\computer_graphics_project\car_racing\tree.h
+	<windows.h>
+	<GL/glut.h>
+
+1713719697 d:\computer_graphics_project\car_racing\lake.h
+	<windows.h>
+	<GL/glut.h>
+
+1713703142 d:\computer_graphics_project\car_racing\building.h
+	<windows.h>
+	<GL/glut.h>
+
+1713702828 d:\computer_graphics_project\car_racing\lampost.h
+	<windows.h>
+	<GL/glut.h>
+
+1713685788 d:\computer_graphics_project\car_racing\car.h
+	<windows.h>
+	<GL/glut.h>
+
+1713974471 d:\computer_graphics_project\car_racing\animation.h
+	<windows.h>
+	<GL/glut.h>
+	<cstdio>
+	"merging.h"
+
+1713974471 d:\computer_graphics_project\car_racing\merging.h
+
+1713974471 d:\computer_graphics_project\car_racing\text.h
+	<bits/stdc++.h>
+	<GL/glut.h>
+
+1714022358 source:d:\glut new\car_racing__glut_-single_road-\main.cpp
+	<windows.h>
+	<GL/glut.h>
+	"road.h"
+	"tree.h"
+	"lake.h"
+	"building.h"
+	"lampost.h"
+	"car.h"
+	"animation.h"
+	"text.h"
+	"carKeyboard.h"
+
+1713974798 d:\glut new\car_racing__glut_-single_road-\road.h
+	<windows.h>
+	<GL/glut.h>
+
+1713974798 d:\glut new\car_racing__glut_-single_road-\tree.h
+	<windows.h>
+	<GL/glut.h>
+
+1713974798 d:\glut new\car_racing__glut_-single_road-\lake.h
+	<windows.h>
+	<GL/glut.h>
+
+1713974798 d:\glut new\car_racing__glut_-single_road-\building.h
+	<windows.h>
+	<GL/glut.h>
+
+1713974798 d:\glut new\car_racing__glut_-single_road-\lampost.h
+	<windows.h>
+	<GL/glut.h>
+
+1713974798 d:\glut new\car_racing__glut_-single_road-\car.h
+	<windows.h>
+	<GL/glut.h>
+
+1713975091 d:\glut new\car_racing__glut_-single_road-\animation.h
+	<windows.h>
+	<GL/glut.h>
+	<cstdio>
+	"merging.h"
+
+1713974798 d:\glut new\car_racing__glut_-single_road-\merging.h
+
+1714026704 d:\glut new\car_racing__glut_-single_road-\text.h
+	<bits/stdc++.h>
+	<GL/glut.h>
+
+1714023911 d:\glut new\car_racing__glut_-single_road-\carkeyboard.h
+	<cstdio>
+	<bits/stdc++.h>
+	<GL/gl.h>
+	<GL/glut.h>
+
+1715625685 source:d:\cg project\car_racing__glut_-single_road-\main.cpp
+	<bits/stdc++.h>
+	<windows.h>
+	<GL/glut.h>
+	<cstdio>
+	<GL/freeglut.h>
+	"road.h"
+	"tree.h"
+	"lake.h"
+	"building.h"
+	"lampost.h"
+	"vehicle.h"
+	"animation.h"
+	"text.h"
+	"carKeyboard.h"
+	"scoreBoard.h"
+	"iconPack.h"
+	"EssentialFunction.h"
+	"group.h"
+	"StartingPage.h"
+	"sound.h"
+	"obstacle.h"
+	"instructions.h"
+	"collision.h"
+	"result.h"
+
+1714424145 d:\cg project\car_racing__glut_-single_road-\road.h
+	<windows.h>
+	<GL/glut.h>
+
+1713974798 d:\cg project\car_racing__glut_-single_road-\tree.h
+	<windows.h>
+	<GL/glut.h>
+
+1713974798 d:\cg project\car_racing__glut_-single_road-\lake.h
+	<windows.h>
+	<GL/glut.h>
+
+1713974798 d:\cg project\car_racing__glut_-single_road-\building.h
+	<windows.h>
+	<GL/glut.h>
+
+1713974798 d:\cg project\car_racing__glut_-single_road-\lampost.h
+	<windows.h>
+	<GL/glut.h>
+
+1714467973 d:\cg project\car_racing__glut_-single_road-\car.h
+	<windows.h>
+	<GL/glut.h>
+
+1715535424 d:\cg project\car_racing__glut_-single_road-\animation.h
+	<windows.h>
+	<GL/glut.h>
+	<cstdio>
+
+1713974798 d:\cg project\car_racing__glut_-single_road-\merging.h
+
+1714455398 d:\cg project\car_racing__glut_-single_road-\text.h
+	<bits/stdc++.h>
+	<GL/glut.h>
+
+1715631700 d:\cg project\car_racing__glut_-single_road-\carkeyboard.h
+	<cstdio>
+	<bits/stdc++.h>
+	<GL/gl.h>
+	<GL/glut.h>
+
+1714467429 d:\cg project\car_racing__glut_-single_road-\group.h
+	<bits/stdc++.h>
+	<GL/glut.h>
+
+1715607643 d:\cg project\car_racing__glut_-single_road-\scoreboard.h
+	<windows.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+	<string.h>
+
+1714728727 d:\cg project\car_racing__glut_-single_road-\iconpack.h
+	<windows.h>
+	<GL/glut.h>
+
+1715629969 d:\cg project\car_racing__glut_-single_road-\essentialfunction.h
+	<windows.h>
+	<GL/glut.h>
+	<random>
+
+1715625761 d:\cg project\car_racing__glut_-single_road-\startingpage.h
+	<bits/stdc++.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+
+1715613656 d:\cg project\car_racing__glut_-single_road-\sound.h
+	<windows.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+	<cstdio>
+
+1715617804 d:\cg project\car_racing__glut_-single_road-\obstacle.h
+	<windows.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+	<cstdio>
+
+1715613687 d:\cg project\car_racing__glut_-single_road-\vehicle.h
+	<windows.h>
+	<GL/glut.h>
+
+1715444005 d:\cg project\car_racing__glut_-single_road-\instructions.h
+
+1715368472 d:\cg project\car_racing__glut_-single_road-\valuesetter.h
+
+1632060791 c:\program files (x86)\codeblocks\mingw\include\gl\freeglut.h
+	"freeglut_std.h"
+	"freeglut_ext.h"
+
+1632060794 c:\program files (x86)\codeblocks\mingw\include\gl\freeglut_ext.h
+	<stdarg.h>
+
+1715447849 d:\cg project\car_racing__glut_-single_road-\windowicon.h
+
+1715625143 d:\cg project\car_racing__glut_-single_road-\collision.h
+	<cstdio>
+	<bits/stdc++.h>
+	<GL/gl.h>
+	<GL/glut.h>
+
+1715632355 d:\cg project\car_racing__glut_-single_road-\result.h
+	<cstdio>
+	<bits/stdc++.h>
+	<GL/gl.h>
+	<GL/glut.h>
+
+1760294877 source:e:\photos\car_racing__glut_-single_road--main\main.cpp
+	<bits/stdc++.h>
+	<windows.h>
+	<GL/glut.h>
+	<cstdio>
+	"road.h"
+	"tree.h"
+	"lake.h"
+	"building.h"
+	"lampost.h"
+	"vehicle.h"
+	"animation.h"
+	"text.h"
+	"carKeyboard.h"
+	"scoreBoard.h"
+	"iconPack.h"
+	"EssentialFunction.h"
+	"group.h"
+	"StartingPage.h"
+	"sound.h"
+	"obstacle.h"
+	"instructions.h"
+	"collision.h"
+	"result.h"
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\road.h
+	<windows.h>
+	<GL/glut.h>
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\tree.h
+	<windows.h>
+	<GL/glut.h>
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\lake.h
+	<windows.h>
+	<GL/glut.h>
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\building.h
+	<windows.h>
+	<GL/glut.h>
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\lampost.h
+	<windows.h>
+	<GL/glut.h>
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\vehicle.h
+	<windows.h>
+	<GL/glut.h>
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\animation.h
+	<windows.h>
+	<GL/glut.h>
+	<cstdio>
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\text.h
+	<bits/stdc++.h>
+	<GL/glut.h>
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\carkeyboard.h
+	<cstdio>
+	<bits/stdc++.h>
+	<GL/gl.h>
+	<GL/glut.h>
+
+1760296176 e:\photos\car_racing__glut_-single_road--main\scoreboard.h
+	<windows.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+	<string.h>
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\iconpack.h
+	<windows.h>
+	<GL/glut.h>
+
+1760296176 e:\photos\car_racing__glut_-single_road--main\essentialfunction.h
+	<windows.h>
+	<GL/glut.h>
+	<random>
+
+1760294379 e:\photos\car_racing__glut_-single_road--main\group.h
+	<bits/stdc++.h>
+	<GL/glut.h>
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\startingpage.h
+	<bits/stdc++.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+
+1760296176 e:\photos\car_racing__glut_-single_road--main\sound.h
+	<windows.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+	<cstdio>
+
+1760296176 e:\photos\car_racing__glut_-single_road--main\obstacle.h
+	<windows.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+	<cstdio>
+
+1760296176 e:\photos\car_racing__glut_-single_road--main\instructions.h
+
+1755030878 e:\photos\car_racing__glut_-single_road--main\collision.h
+	<cstdio>
+	<bits/stdc++.h>
+	<GL/gl.h>
+	<GL/glut.h>
+
+1760296176 e:\photos\car_racing__glut_-single_road--main\result.h
+	<cstdio>
+	<bits/stdc++.h>
+	<GL/gl.h>
+	<GL/glut.h>
+
+1760296435 source:d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\main.cpp
+	<bits/stdc++.h>
+	<windows.h>
+	<GL/glut.h>
+	<cstdio>
+	"road.h"
+	"tree.h"
+	"lake.h"
+	"building.h"
+	"lampost.h"
+	"vehicle.h"
+	"animation.h"
+	"text.h"
+	"carKeyboard.h"
+	"scoreBoard.h"
+	"iconPack.h"
+	"EssentialFunction.h"
+	"group.h"
+	"StartingPage.h"
+	"sound.h"
+	"obstacle.h"
+	"instructions.h"
+	"collision.h"
+	"result.h"
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\road.h
+	<windows.h>
+	<GL/glut.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\tree.h
+	<windows.h>
+	<GL/glut.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\lake.h
+	<windows.h>
+	<GL/glut.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\building.h
+	<windows.h>
+	<GL/glut.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\lampost.h
+	<windows.h>
+	<GL/glut.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\vehicle.h
+	<windows.h>
+	<GL/glut.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\animation.h
+	<windows.h>
+	<GL/glut.h>
+	<cstdio>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\text.h
+	<bits/stdc++.h>
+	<GL/glut.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\carkeyboard.h
+	<cstdio>
+	<bits/stdc++.h>
+	<GL/gl.h>
+	<GL/glut.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\scoreboard.h
+	<windows.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+	<string.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\iconpack.h
+	<windows.h>
+	<GL/glut.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\essentialfunction.h
+	<windows.h>
+	<GL/glut.h>
+	<random>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\group.h
+	<bits/stdc++.h>
+	<GL/glut.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\startingpage.h
+	<bits/stdc++.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\sound.h
+	<windows.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+	<cstdio>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\obstacle.h
+	<windows.h>
+	<GL/glut.h>
+	<bits/stdc++.h>
+	<cstdio>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\instructions.h
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\collision.h
+	<cstdio>
+	<bits/stdc++.h>
+	<GL/gl.h>
+	<GL/glut.h>
+
+1760296435 d:\car_racing__glut_-single_road--main\car_racing__glut_-single_road--main\result.h
+	<cstdio>
+	<bits/stdc++.h>
+	<GL/gl.h>
+	<GL/glut.h>
+
